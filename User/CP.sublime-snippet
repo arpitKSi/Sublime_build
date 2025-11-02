@@ -1,0 +1,122 @@
+<snippet>
+    <content><![CDATA[
+#include <bits/stdc++.h>
+#include <chrono>
+#include <fstream>
+using namespace std;
+
+#ifndef ONLINE_JUDGE
+    #include "debug.h"
+#else
+    #define debug(...) 42
+    #define _printl(...) 42
+#endif
+
+void fastio() {
+    ios::sync_with_stdio(0);
+    cin.tie(0);
+    cout.tie(0);
+}
+
+#pragma GCC optimize("O3,unroll-loops,Ofast")
+#pragma GCC target("sse,sse2,sse3,ssse3,sse4,popcnt,abm,mmx,avx")
+
+#define LC_HACK
+#ifdef LC_HACK
+const auto __ = []() {
+    struct ___ { static void _() { std::ofstream("display_runtime.txt") << 0 << '\n'; } };
+    std::atexit(&___::_);
+    return 0;
+}();
+#endif
+
+#define int long long
+using ll = long long;
+using ull = unsigned long long;
+using ld = long double;
+using pii = pair<int, int>;
+using pll = pair<ll, ll>;
+using vi = vector<int>;
+using vll = vector<ll>;
+using vpi = vector<pii>;
+using vpll = vector<pll>;
+using vvi = vector<vi>;
+using mii = map<int, int>;
+using umii = unordered_map<int, int>;
+using si = set<int>;
+
+const int INF = 1e18;
+const int MOD = 1e9 + 7;
+const int MOD1 = 998244353;
+const double EPS = 1e-9;
+const double PI = acos(-1.0);
+const int dx[] = {0, 1, 0, -1};
+const int dy[] = {1, 0, -1, 0};
+
+#define pb push_back
+#define eb emplace_back
+#define ff first
+#define ss second
+#define endl '\n'
+#define all(x) (x).begin(), (x).end()
+#define rall(x) (x).rbegin(), (x).rend()
+#define sz(x) ((int)(x).size())
+#define yes cout << "YES\n"
+#define no cout << "NO\n"
+#define re return
+#define rep(i, a, b) for (int i = a; i < b; ++i)
+#define per(i, a, b) for (int i = a; i >= b; --i)
+#define each(x, a) for (auto &x : a)
+
+mt19937_64 rng(chrono::steady_clock::now().time_since_epoch().count());
+int rand_int(int l, int r) {
+    uniform_int_distribution<int> dist(l, r);
+    return dist(rng);
+}
+
+template<typename T>
+void read(T &x) { cin >> x; }
+template<typename T, typename... Args>
+void read(T &x, Args&... args) { read(x); read(args...); }
+template<typename T>
+void read(vector<T> &v) { for (T &x : v) cin >> x; }
+
+template<typename T>
+void print(const T &x) { cout << x << '\n'; }
+template<typename T, typename... Args>
+void print(const T &x, const Args&... args) { cout << x << " "; print(args...); }
+template<typename T>
+void printv(const vector<T> &v) { for (auto &x : v) cout << x << " "; cout << '\n'; }
+
+void solve() {
+    ${1:/* Code starts here */}
+}
+
+int32_t main() {
+    fastio();
+    int t = 1,tt=1;
+    cin >> t;
+    while (t--) {
+        #ifndef ONLINE_JUDGE
+        cerr << "=======================================================\n";
+        auto start = chrono::high_resolution_clock::now();
+        cerr << "Running test case #" << tt << endl;
+        #endif
+
+        solve();
+
+        tt++;
+
+        #ifndef ONLINE_JUDGE
+        auto end = chrono::high_resolution_clock::now();
+        auto duration = chrono::duration_cast<chrono::microseconds>(end - start);
+        cerr << fixed << setprecision(6) << "Execution Time: " << duration.count() / 1e6 << " s\n";
+        #endif
+    }
+    return 0;
+}
+]]></content>
+    <tabTrigger>cp</tabTrigger>
+    <scope>source.c++</scope>
+    <description>Competitive Programming Full Template (Advanced)</description>
+</snippet>

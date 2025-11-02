@@ -1,0 +1,9 @@
+{
+	"font_size": 13,
+	"theme": "Default.sublime-theme",
+	"color_scheme": "GitHub Light.sublime-color-scheme",
+	"ignored_packages":
+	[
+		"Vintage",
+	],
+}

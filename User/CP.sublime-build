@@ -1,0 +1,8 @@
+    {
+        // IMPORTANT: Replace /home/yourusername/cp_setup/cp_runner.py with your actual path
+        "shell_cmd": "python3 \"/home/arpitksi/cp_setup/cp_runner.py\" \"$file\"",
+        "working_dir": "$file_path",
+        "selector": "source.c++",
+        "file_regex": "^(..[^:]*):([0-9]+):?([0-9]+)?:? (.*)$"
+    }
+    
